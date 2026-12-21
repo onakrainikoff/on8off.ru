@@ -1,0 +1,46 @@
+---
+import PageLayout from "@layouts/PageLayout.astro";
+import Container from "@components/Container.astro";
+---
+
+<PageLayout title="404 — Страница не найдена" description="Запрашиваемая страница не существует или была перемещена.">
+  <Container size="md">
+    <div 
+      style="min-height: 75vh; padding-top: 6rem; padding-bottom: 3rem;"
+      class="flex flex-col items-center justify-center text-center"
+    >
+      <div 
+        style="font-size: 5rem; line-height: 1;" 
+        class="font-bold font-mono tracking-tight text-black dark:text-white select-none"
+      >
+        404
+      </div>
+
+      <h1 class="mt-4 text-xl sm:text-2xl font-semibold text-black dark:text-white">
+        Страница не найдена
+      </h1>
+
+      <p class="mt-3 max-w-md text-sm sm:text-base text-black/70 dark:text-white/70 leading-relaxed">
+        Похоже, эта ссылка устарела, страница была перемещена или в адресе закралась опечатка.
+      </p>
+
+           <div 
+        style="margin-top: 2rem;" 
+        class="flex flex-wrap items-center justify-center gap-4"
+      >
+        <a
+          href="/"
+          class="px-5 py-2.5 rounded-lg text-sm font-medium bg-black text-white dark:bg-white dark:text-black hover:opacity-85 transition-opacity"
+        >
+          На главную
+        </a>
+        <a
+          href="/search"
+          class="px-5 py-2.5 rounded-lg text-sm font-medium border border-black/15 dark:border-white/20 bg-black/5 dark:bg-white/5 text-black dark:text-white hover:bg-black/10 dark:hover:bg-white/10 transition-colors"
+        >
+          Поиск по сайту
+        </a>
+      </div>
+    </div>
+  </Container>
+</PageLayout>

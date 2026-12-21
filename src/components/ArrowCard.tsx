@@ -1,6 +1,12 @@
 import { formatDate, truncateText } from "@lib/utils"
 import type { CollectionEntry } from "astro:content"
 
+const collectionLabels: Record<string, string> = {
+  blog: "Публикация",
+  projects: "Проект",
+  samples: "Пример",
+}
+
 type Props = {
   entry: CollectionEntry<"blog"> | CollectionEntry<"projects">
   pill?: boolean
@@ -13,7 +19,7 @@ export default function ArrowCard({ entry, pill }: Props) {
         <div class="flex flex-wrap items-center gap-2">
           {pill &&
             <div class="text-sm capitalize px-2 py-0.5 rounded-full border border-black/15 dark:border-white/25">
-              {entry.collection === "blog" ? "post" : "project"}
+              {collectionLabels[entry.collection] || entry.collection}
             </div>
           }
           <div class="text-sm uppercase">

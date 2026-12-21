@@ -2,52 +2,53 @@ import type { Site, Page, Links, Socials } from "@types"
 
 // Global
 export const SITE: Site = {
-  TITLE: "Astro Sphere",
-  DESCRIPTION: "Welcome to Astro Sphere, a portfolio and blog for designers and developers.",
-  AUTHOR: "Mark Horn",
-}
-
-// Work Page
-export const WORK: Page = {
-  TITLE: "Work",
-  DESCRIPTION: "Places I have worked.",
+  TITLE: "on8off",
+  DESCRIPTION: "Добро пожаловать в мой личный блог о программировании!",
+  AUTHOR: "Олег Накрайников",
 }
 
 // Blog Page
 export const BLOG: Page = {
-  TITLE: "Blog",
-  DESCRIPTION: "Writing on topics I am passionate about.",
+  TITLE: "Публикации",
+  DESCRIPTION: "Статьи и заметки.",
 }
 
 // Projects Page 
 export const PROJECTS: Page = {
-  TITLE: "Projects",
-  DESCRIPTION: "Recent projects I have worked on.",
+  TITLE: "Проекты",
+  DESCRIPTION: "Мои пет-проекты, опенсорс и коммерческие разработки.",
 }
+
+// Samples Page 
+export const SAMPLES: Page = {
+  TITLE: "Примеры",
+  DESCRIPTION: "Сниппеты, шаблоны и рабочие примеры кода.",
+}
+
 
 // Search Page
 export const SEARCH: Page = {
-  TITLE: "Search",
-  DESCRIPTION: "Search all posts and projects by keyword.",
+  TITLE: "Поиск",
+  DESCRIPTION: "Поиск по публикациям, проектам и примерам.",
 }
 
 // Links
 export const LINKS: Links = [
   { 
-    TEXT: "Home", 
+    TEXT: "Главная  ", 
     HREF: "/", 
   },
   { 
-    TEXT: "Work", 
-    HREF: "/work", 
-  },
-  { 
-    TEXT: "Blog", 
-    HREF: "/blog", 
-  },
-  { 
-    TEXT: "Projects", 
+    TEXT: "Проекты", 
     HREF: "/projects", 
+  },
+  { 
+    TEXT: "Примеры", 
+    HREF: "/samples", 
+  },
+  { 
+    TEXT: "Публикации", 
+    HREF: "/blog", 
   },
 ]
 
@@ -56,26 +57,32 @@ export const SOCIALS: Socials = [
   { 
     NAME: "Email",
     ICON: "email", 
-    TEXT: "markhorn.dev@gmail.com",
-    HREF: "mailto:markhorn.dev@gmail.com",
+    TEXT: "onakrainikoff@gmail.com",
+    HREF: "mailto:onakrainikoff@gmail.com",
   },
   { 
     NAME: "Github",
     ICON: "github",
-    TEXT: "markhorn-dev",
-    HREF: "https://github.com/markhorn-dev/astro-sphere"
+    TEXT: "onakrainikoff",
+    HREF: "https://github.com/onakrainikoff"
   },
   { 
-    NAME: "LinkedIn",
-    ICON: "linkedin",
-    TEXT: "markhorn-dev",
-    HREF: "https://www.linkedin.com/in/markhorn-dev/",
+    NAME: "Telegram",
+    ICON: "telegram",
+    TEXT: "onakrainikoff",
+    HREF: "https://t.me/onakrainikoff",
   },
   { 
     NAME: "Twitter",
     ICON: "twitter-x",
-    TEXT: "markhorn_dev",
-    HREF: "https://twitter.com/markhorn_dev",
+    TEXT: "onakrainikoff",
+    HREF: "https://x.com/onakrainikoff",
   },
+  { 
+    NAME: "Habr",
+    ICON: "habr", 
+    TEXT: "onakrainikoff", 
+    HREF: "https://habr.com/ru/users/onakrainikoff/articles/" 
+  }
 ]
 

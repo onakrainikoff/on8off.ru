@@ -1,49 +1,8 @@
-![Astro Sphere Lighthouse Score](_astrosphere.jpg)
+# on8off.ru
 
-Astro Sphere is a static, minimalist, lightweight, lightning fast portfolio and blog theme based on my personal website.
+Site: https://on8off.ru
 
-It is primarily Astro, Tailwind and Typescript, with a very small amount of SolidJS for stateful components.
-
-## 🚀 Deploy your own
-
-[![Deploy with Vercel](_deploy_vercel.svg)](https://vercel.com/new/clone?repository-url=https://github.com/markhorn-dev/astro-sphere)  [![Deploy with Netlify](_deploy_netlify.svg)](https://app.netlify.com/start/deploy?repository=https://github.com/markhorn-dev/astro-sphere)
-
-## 📋 Features
-
-- ✅ 100/100 Lighthouse performance
-- ✅ Responsive
-- ✅ Accessible
-- ✅ SEO-friendly
-- ✅ Typesafe
-- ✅ Minimal style
-- ✅ Light/Dark Theme
-- ✅ Animated UI
-- ✅ Tailwind styling
-- ✅ Auto generated sitemap
-- ✅ Auto generated RSS Feed
-- ✅ Markdown support
-- ✅ MDX Support (components in your markdown)
-- ✅ Searchable content (posts and projects)
-- ✅ Code Blocks - copy to clipboard
-
-## 💯 Lighthouse score
-![Astro Sphere Lighthouse Score](_lighthouse.png)
-
-## 🕊️ Lightweight
-All pages under 100kb (including fonts)
-
-## ⚡︎ Fast
-Rendered in ~40ms on localhost
-
-## 📄 Configuration
-
-The blog posts on the demo serve as the documentation and configuration.
-
-## 💻 Commands
-
-All commands are run from the root of the project, from a terminal:
-
-Replace npm with your package manager of choice. `npm`, `pnpm`, `yarn`, `bun`, etc
+## Commands
 
 | Command                   | Action                                           |
 | :------------------------ | :----------------------------------------------- |
@@ -59,29 +18,51 @@ Replace npm with your package manager of choice. `npm`, `pnpm`, `yarn`, `bun`, e
 | `npm run lint`            | Run ESLint                                       |
 | `npm run lint:fix`        | Auto-fix ESLint issues                           |
 
-## 🗺️ Roadmap
 
-A few features I plan to implement
-- ⬜ Article Pages - Table of Contents
-- ⬜ Article Pages - Share on social media
+## How to add content
 
-## ✨ Acknowledgement
+- Add Project and Sample: `src/content/projects/*.md` and `src/content/samples/*.md`
 
-Theme inspired by [Paco Coursey](https://paco.me/), [Lee Robinson](https://leerob.io/) and [Hayden Bleasel](https://www.haydenbleasel.com/)
+```
+---
+title: "Название проекта или примера"
+summary: "Короткое описание в 1–2 предложения для карточки в списке"
+date: "Dec 21 2026"
+draft: false
+tags:
+  - Java
+  - Spring Boot
+  - Elasticsearch
+demoUrl: "https://..." # Опционально: ссылка на демо или статью
+repoUrl: "https://github.com..." # Опционально: ссылка на исходный код
+---
 
-## 🏛️ License
+Подробное описание, архитектура и фрагменты кода...
+```
+
+- Add Post: `src/content/blog/*.md` 
+
+```
+---
+title: "Заголовок статьи"
+summary: "Краткий анонс статьи для карточки и мета-описания"
+date: "Dec 21 2026"
+draft: false
+tags:
+  - DevOps
+  - CI/CD
+---
+
+Основной текст публикации...
+```
+
+##  Docs
+
+- [Markdown in Astro](https://docs.astro.build/en/guides/markdown-content/) 
+- [Content collections](https://docs.astro.build/en/guides/content-collections/)
+- [astro-sphere](https://github.com/markhorn-dev/astro-sphere)
+
+
+## License
 
 MIT
-
-# 1.0.1 Update
-
-Added ability to run dev and preview on local network.
-added npm run dev:network
-added npm run preview:network
-
-Added slightly more particle density in both light and dark mode.
-
-Added subtle dark mode star and meteor animations.
-
-Removed eslint config
-
