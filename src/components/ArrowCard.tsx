@@ -44,7 +44,7 @@ return (
       <div class="font-semibold mt-3 text-black dark:text-white line-clamp-2">
         {entry.data.title}
       </div>
-      <div class="text-sm line-clamp-2">
+      <div class="text-xs line-clamp-2">
         {entry.data.summary}
       </div>
       <ul class="flex flex-wrap mt-2 gap-1">
