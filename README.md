@@ -28,6 +28,23 @@ Site: https://on8off.ru
 ## Content filelds
 See [src/content/config.ts](src/content/config.ts)
 
+### Example
+
+```md
+---
+title: "Мой проект"
+summary: "Проект посвящен"
+date: "2026-01-01"
+draft: false
+tags:
+- Java
+- SpringBoot
+demoUrl: https://astro-sphere-demo.vercel.app
+repoUrl: https://github.com/markhorn-dev/astro-sphere
+externalUrl:
+---
+```
+
 ##  Docs
 
 - [Markdown in Astro](https://docs.astro.build/en/guides/markdown-content/) 
