@@ -1,7 +1,7 @@
 ---
 title: "Astro Sphere: File Structure"
 summary: "You'll find these directories and files in the project. What do they do?"
-date: "Mar 17 2024"
+date: "2026-01-01"
 draft: false
 tags:
 - Tutorial

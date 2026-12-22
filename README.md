@@ -18,43 +18,15 @@ Site: https://on8off.ru
 | `npm run lint`            | Run ESLint                                       |
 | `npm run lint:fix`        | Auto-fix ESLint issues                           |
 
+## Content collections
+### Projects
 
-## How to add content
+- Projects: `src/content/projects`
+- Samples: `src/content/samples`
+- Posts: `src/content/blog`
 
-- Add Project and Sample: `src/content/projects/*.md` and `src/content/samples/*.md`
-
-```
----
-title: "Название проекта или примера"
-summary: "Короткое описание в 1–2 предложения для карточки в списке"
-date: "Dec 21 2026"
-draft: false
-tags:
-  - Java
-  - Spring Boot
-  - Elasticsearch
-demoUrl: "https://..." # Опционально: ссылка на демо или статью
-repoUrl: "https://github.com..." # Опционально: ссылка на исходный код
----
-
-Подробное описание, архитектура и фрагменты кода...
-```
-
-- Add Post: `src/content/blog/*.md` 
-
-```
----
-title: "Заголовок статьи"
-summary: "Краткий анонс статьи для карточки и мета-описания"
-date: "Dec 21 2026"
-draft: false
-tags:
-  - DevOps
-  - CI/CD
----
-
-Основной текст публикации...
-```
+## Content filelds
+See [src/content/config.ts](src/content/config.ts)
 
 ##  Docs
 

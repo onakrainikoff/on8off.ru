@@ -14,10 +14,10 @@ type Props = {
 
 const { entry } = Astro.props
 const { collection, data, body } = entry
-const { title, summary, date } = data
+const { title, summary, date, tags } = data
 
-const demoUrl = collection === "projects" ? data.demoUrl : null
-const repoUrl = collection === "projects" ? data.repoUrl : null
+const demoUrl = collection === "projects" || collection === "samples" ? data.demoUrl : null
+const repoUrl = collection === "projects" ||  collection === "samples" ? data.repoUrl : null
 ---
 
 <div>
@@ -50,6 +50,17 @@ const repoUrl = collection === "projects" ? data.repoUrl : null
   <div class="mt-1">
     {summary}
   </div>
+
+  {tags && tags.length > 0 && (
+    <ul class="flex flex-wrap mt-4 gap-1.5">
+      {tags.map((tag: string) => (
+        <li class="text-xs uppercase py-0.5 px-2 rounded bg-black/5 dark:bg-white/10 text-black/75 dark:text-white/75">
+          {tag}
+        </li>
+      ))}
+    </ul>
+  )}
+
   {(demoUrl || repoUrl) && 
   <div class="mt-4 flex flex-wrap gap-2">
     {demoUrl && 
