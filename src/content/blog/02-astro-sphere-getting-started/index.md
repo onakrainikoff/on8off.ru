@@ -7,6 +7,7 @@ tags:
 - Tutorial
 - Astro
 - Astro Sphere
+externalUrl: https://github.com
 ---
 
 Astro Sphere is designed to be configurable. This article will cover the basics on

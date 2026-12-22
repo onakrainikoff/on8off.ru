@@ -9,8 +9,9 @@ type Context = {
 export async function GET(context: Context) {
 	const posts = await getCollection("blog")
   const projects = await getCollection("projects")
+  const samples = await getCollection("samples")
 
-  const items = [...posts, ...projects]
+  const items = [...posts, ...projects, ...samples]
 
   items.sort((a, b) => new Date(b.data.date).getTime() - new Date(a.data.date).getTime())
 
@@ -22,9 +23,7 @@ export async function GET(context: Context) {
       title: item.data.title,
       description: item.data.summary,
       pubDate: item.data.date,
-      link: item.slug.startsWith("blog")
-        ? `/blog/${item.slug}/`
-        : `/projects/${item.slug}/`,
+      link: item.data.externalUrl || `/${item.collection}/${item.slug}/`,
     })),
   })
 }

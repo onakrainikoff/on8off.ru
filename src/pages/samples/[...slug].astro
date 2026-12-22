@@ -18,10 +18,10 @@ export async function getStaticPaths() {
 // Get the requested sample
 type Props = CollectionEntry<"samples">
 const sample = Astro.props
-const { title, summary } = sample.data
+const { title, summary, externalUrl } = sample.data
 ---
 
-<PageLayout title={title} description={summary}>
+<PageLayout title={title} description={summary} noindex={Boolean(externalUrl)}>
   <TopLayout>
     <div class="animate">
       <ArticleTopLayout entry={sample} />
