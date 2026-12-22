@@ -16,8 +16,8 @@ const { entry } = Astro.props
 const { collection, data, body } = entry
 const { title, summary, date, tags } = data
 
-const demoUrl = collection === "projects" || collection === "samples" ? data.demoUrl : null
-const repoUrl = collection === "projects" ||  collection === "samples" ? data.repoUrl : null
+const demoUrl = collection === "projects" || collection === "samples" || collection === "blog" ? data.demoUrl : null
+const repoUrl = collection === "projects" ||  collection === "samples" || collection === "blog" ? data.repoUrl : null
 ---
 
 <div>
@@ -69,7 +69,7 @@ const repoUrl = collection === "projects" ||  collection === "samples" ? data.re
           <use href="/ui.svg#globe" class="fill-current group-hover:fill-black group-hover:dark:fill-white blend"/>
         </svg>
         <span class="text-current group-hover:text-black group-hover:dark:text-white blend">
-          See Demo
+          Смотреть Demo
         </span>
       </a>
     }
@@ -79,7 +79,7 @@ const repoUrl = collection === "projects" ||  collection === "samples" ? data.re
           <use href="/ui.svg#link" class="fill-current group-hover:fill-black group-hover:dark:fill-white blend"/>
         </svg>
         <span class="text-current group-hover:text-black group-hover:dark:text-white blend">
-          See Repository
+          Смотреть Repository
         </span>
       </a>
     }
