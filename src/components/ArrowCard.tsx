@@ -8,7 +8,7 @@ const collectionLabels: Record<string, string> = {
 }
 
 type Props = {
-  entry: CollectionEntry<"blog"> | CollectionEntry<"projects">
+  entry: CollectionEntry<"blog"> | CollectionEntry<"projects"> | CollectionEntry<"samples">
   pill?: boolean
 }
 
