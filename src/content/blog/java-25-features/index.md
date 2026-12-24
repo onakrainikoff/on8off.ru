@@ -36,7 +36,7 @@ public class PositiveBigInteger extends BigInteger {
 }
 ```
 
-[src](https://github.com/onakrainikoff/java-versions-features/blob/main/java-25/src/main/java/flexible_constructor_bodies/Main.java)
+\[[Исходный код](https://github.com/onakrainikoff/java-versions-features/blob/main/java-25/src/main/java/flexible_constructor_bodies/Main.java)\]
 
 **Официальная документация:**
 - [JEP 513: Flexible Constructor Bodies](https://openjdk.org/jeps/513)
@@ -75,7 +75,7 @@ if (obj instanceof Point(int x, _)) {
 }
 ```
 
-[src](https://github.com/onakrainikoff/java-versions-features/blob/main/java-25/src/main/java/unnamed_variables/Main.java)
+\[[Исходный код](https://github.com/onakrainikoff/java-versions-features/blob/main/java-25/src/main/java/unnamed_variables/Main.java)\]
 
 **Официальная документация:**
 - [JEP 456: Unnamed Variables & Patterns](https://openjdk.org/jeps/456)
@@ -92,7 +92,7 @@ void main() {
 }
 ```
 
-[src](https://github.com/onakrainikoff/java-versions-features/blob/main/java-25/src/main/java/compact_instance_main_methods/Main.java)
+\[[Исходный код](https://github.com/onakrainikoff/java-versions-features/blob/main/java-25/src/main/java/compact_instance_main_methods/Main.java)\]
 
 **Официальная документация:**
 - [JEP 512: Compact Source Files and Instance Main Methods](https://openjdk.org/jeps/512)
@@ -141,7 +141,7 @@ List<String> strs = numbers.stream()
 System.out.println(strs); // Результат: [1, 2, 3, 4, 5]
 ```
 
-[src](https://github.com/onakrainikoff/java-versions-features/blob/main/java-25/src/main/java/stream_gatherers/Main.java)
+\[[Исходный код](https://github.com/onakrainikoff/java-versions-features/blob/main/java-25/src/main/java/stream_gatherers/Main.java)\]
 
 **Официальная документация:**
 - [JEP 485: Stream Gatherers](https://openjdk.org/jeps/485)

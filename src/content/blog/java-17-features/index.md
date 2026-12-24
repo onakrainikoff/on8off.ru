@@ -76,7 +76,7 @@ System.out.println(product.title());
 System.out.println(product.price());
 ```
 
-[src](https://github.com/onakrainikoff/java-versions-features/blob/main/java-17/src/main/java/records/Main.java)
+\[[Исходный код](https://github.com/onakrainikoff/java-versions-features/blob/main/java-17/src/main/java/records/Main.java)\]
 
 Ограничения и особенности:
 - **Наследование**:	все `record` неявно `final` — от них нельзя унаследоваться, и они не могут наследоваться от других классов (кроме неявного `java.lang.Record`);
@@ -137,7 +137,7 @@ List<OrderSummary> summaries = orders.stream()
     // 5. Расширение интерфейса
     public non-sealed interface TestNotification extends Notification {}
 ```
-[src](https://github.com/onakrainikoff/java-versions-features/blob/main/java-17/src/main/java/sealed_classes/Main.java)
+\[[Исходный код](https://github.com/onakrainikoff/java-versions-features/blob/main/java-17/src/main/java/sealed_classes/Main.java)\]
 
 Правила для наследников:
 - **Единый пакет или модуль**. Все прямые наследники из списка permits должны находиться в том же пакете (`package`), что и родительский `sealed`-класс (или в том же модуле `JPMS`, если проект использует `module-info.java`).
@@ -164,7 +164,7 @@ String dayType = switch (day) {
 };
 ```
 
-[src](https://github.com/onakrainikoff/java-versions-features/blob/main/java-17/src/main/java/switch_expressions/Main.java)
+\[[Исходный код](https://github.com/onakrainikoff/java-versions-features/blob/main/java-17/src/main/java/switch_expressions/Main.java)\]
 
 **Официальная документация:**
 - [JEP 361: Switch Expressions](https://openjdk.org/jeps/361)
@@ -183,8 +183,7 @@ String json = """
         """;
 ```
 
-[src](https://github.com/onakrainikoff/java-versions-features/blob/main/java-17/src/main/java/text_blocks/Main.java)
-
+\[[Исходный код](https://github.com/onakrainikoff/java-versions-features/blob/main/java-17/src/main/java/text_blocks/Main.java)\]
 **Официальная документация:**
 - [JEP 378: Text Blocks](https://openjdk.org/jeps/378)
 
@@ -205,7 +204,7 @@ if (obj instanceof String s && !s.isEmpty()) {
 }
 ```
 
-[src](https://github.com/onakrainikoff/java-versions-features/blob/main/java-17/src/main/java/instanceof_pattern_matching/Main.java)
+\[[Исходный код](https://github.com/onakrainikoff/java-versions-features/blob/main/java-17/src/main/java/instanceof_pattern_matching/Main.java)\]
 
 Официальная документация:
 - [JEP 394: Pattern Matching for instanceof](https://openjdk.org/jeps/394)
@@ -288,7 +287,7 @@ String json = """
 System.out.println(json);
 ```
 
-[src](https://github.com/onakrainikoff/java-versions-features/blob/main/java-17/src/main/java/string_new_methods/Main.java)
+\[[Исходный код](https://github.com/onakrainikoff/java-versions-features/blob/main/java-17/src/main/java/string_new_methods/Main.java)\]
 
 <a id="9-random-generators"></a>
 ## 9. Новый API генераторов псевдослучайных чисел
@@ -317,7 +316,7 @@ user.address.city.toLowerCase();
 // Cannot read field "city" because "address" is null
 ```
 
-[src](https://github.com/onakrainikoff/java-versions-features/blob/main/java-17/src/main/java/helpful_npe/Main.java)
+\[[Исходный код](https://github.com/onakrainikoff/java-versions-features/blob/main/java-17/src/main/java/helpful_npe/Main.java)\]
 
 **Официальная документация:**
 - [JEP 358: Helpful NullPointerExceptions](https://openjdk.org/jeps/358)
@@ -329,7 +328,7 @@ user.address.city.toLowerCase();
 Сборщики с низкими задержками `ZGC` (JEP 377) и Shenandoah (JEP 379) переведены в статус production-ready (в `Java 11` `ZGC` был экспериментальным).
 
 <a id="12-other-changes"></a>
-## Другие изменения
+## 12. Другие изменения
 
 - **Строгая инкапсуляция внутренних** `API JDK`. Доступ к внутренним пакетам (таким как `sun.misc.*`) по умолчанию полностью заблокирован. Флаг `--illegal-access`, который позволял обходить это ограничение в `Java 11–16`, больше не работает — для доступа к конкретным внутренним пакетам старых библиотек требуются явные флаги `--add-opens` или `--add-exports`. Подробнее в [JEP 403](https://openjdk.org/jeps/403).
 - **Утилита `jpackage`**. Инструмент для сборки нативных установщиков (`.exe`, `.msi`, `.pkg`, `.dmg`, `.deb`, `.rpm`), включающих само `Java`-приложение и минимально необходимый образ `JRE`. Подробнее в [JEP 392](https://openjdk.org/jeps/392).

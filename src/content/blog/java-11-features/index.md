@@ -41,7 +41,7 @@ var message = "Hello, Java 11!"; // Тип String
 // В лямбдах — можно ставить аннотации
 BiFunction<Integer, Integer, Integer> sum = (@NonNull var a, var b) -> a + b;
 ```
-[src](https://github.com/onakrainikoff/java-versions-features/blob/main/java-11/src/main/java/local_variable_type_inference/Main.java)
+\[[Исходный код](https://github.com/onakrainikoff/java-versions-features/blob/main/java-11/src/main/java/local_variable_type_inference/Main.java)\]
 
 **Официальная документация:** 
 - [JEP 286: Local-Variable Type Inference (Java 10)](https://openjdk.org/jeps/286)
@@ -66,7 +66,7 @@ List<String> source = new ArrayList<>(List.of("A", "B"));
 List<String> immutableCopy = List.copyOf(source);
 ```
 
-[src](https://github.com/onakrainikoff/java-versions-features/blob/main/java-11/src/main/java/collections_factory_methods/Main.java)
+\[[Исходный код](https://github.com/onakrainikoff/java-versions-features/blob/main/java-11/src/main/java/collections_factory_methods/Main.java)\]
 
 **Официальная документация:**
 - [JEP 269: Convenience Factory Methods for Collections](https://openjdk.org/jeps/269)
@@ -93,7 +93,7 @@ client.sendAsync(request, HttpResponse.BodyHandlers.ofString())
         .thenAccept(System.out::println);
 ```
 
-[src](https://github.com/onakrainikoff/java-versions-features/blob/main/java-11/src/main/java/new_htt_client/Main.java)
+\[[Исходный код](https://github.com/onakrainikoff/java-versions-features/blob/main/java-11/src/main/java/new_htt_client/Main.java)\]
 
 **Официальная документация:**
 - [JEP 321: HTTP Client (Standard)](https://openjdk.org/jeps/321)
@@ -119,7 +119,7 @@ System.out.println(text.strip()); // "Hello\nWorld"
 .forEach(System.out::println);
 ```
 
-[src](https://github.com/onakrainikoff/java-versions-features/blob/main/java-11/src/main/java/new_string_methods/Main.java)
+\[[Исходный код](https://github.com/onakrainikoff/java-versions-features/blob/main/java-11/src/main/java/new_string_methods/Main.java)\]
 
 <a id="5-read-write-files"></a>
 ## 5. Упрощенное чтение и запись файлов
@@ -140,7 +140,7 @@ List<String> list = Files.readAllLines(path);
 System.out.println(list);
 ```
 
-[src](https://github.com/onakrainikoff/java-versions-features/blob/main/java-11/src/main/java/read_write_string/Main.java)
+\[[Исходный код](https://github.com/onakrainikoff/java-versions-features/blob/main/java-11/src/main/java/read_write_string/Main.java)\]
 
 <a id="6-try-with-resources"></a>
 ## 6. Улучшенный try-with-resources
@@ -155,7 +155,7 @@ try (reader) {
 }
 ```
 
-[src](https://github.com/onakrainikoff/java-versions-features/blob/main/java-11/src/main/java/try_with_resources_improvement/Main.java)
+\[[Исходный код](https://github.com/onakrainikoff/java-versions-features/blob/main/java-11/src/main/java/try_with_resources_improvement/Main.java)\]
 
 **Официальная документация:**
 - [Milling Project Coin (JEP 213)](https://openjdk.org/jeps/213)
@@ -181,7 +181,7 @@ public interface Logger {
 }
 ```
 
-[srс](https://github.com/onakrainikoff/java-versions-features/blob/main/java-11/src/main/java/private_interface_methods/Main.java)
+\[[Исходный код](https://github.com/onakrainikoff/java-versions-features/blob/main/java-11/src/main/java/private_interface_methods/Main.java)\]
 
 **Официальная документация:**
 - [Private Interface Methods](https://docs.oracle.com/javase/tutorial/java/IandI/defaultmethods.html)
@@ -211,7 +211,7 @@ List<String> nonBlank = List.of("A", " ", "B").stream()
 System.out.println(nonBlank);
 ```
 
-[src](https://github.com/onakrainikoff/java-versions-features/blob/main/java-11/src/main/java/stream_api_improvements/Main.java)
+\[[Исходный код](https://github.com/onakrainikoff/java-versions-features/blob/main/java-11/src/main/java/stream_api_improvements/Main.java)\]
 
 <a id="9-reactive-streams"></a>
 ## 9. Reactive Streams (Flow API)
@@ -291,7 +291,7 @@ try (SubmissionPublisher<String> publisher = new SubmissionPublisher<>()) {
 Thread.sleep(500);
 ```
 
-[src](https://github.com/onakrainikoff/java-versions-features/blob/main/java-11/src/main/java/flow_api/Main.java)
+\[[Исходный код](https://github.com/onakrainikoff/java-versions-features/blob/main/java-11/src/main/java/flow_api/Main.java)\]
 
 **Официальная документация:**
 - [JEP 266: More Concurrency Updates](https://openjdk.org/jeps/266)

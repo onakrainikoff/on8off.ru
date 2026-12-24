@@ -157,7 +157,7 @@ try (var executor = Executors.newVirtualThreadPerTaskExecutor()) {
 
 </details>
 
-[src](https://github.com/onakrainikoff/java-versions-features/blob/main/java-21/src/main/java/virtual_threads/Main.java)
+\[[Исходный код](https://github.com/onakrainikoff/java-versions-features/blob/main/java-21/src/main/java/virtual_threads/Main.java)\]
 
 **Официальная документация:**
 - [JEP 444: Virtual Threads](https://openjdk.org/jeps/444)
@@ -194,7 +194,7 @@ static String formatObject(Object obj) {
 }
 ```
 
-[src](https://github.com/onakrainikoff/java-versions-features/blob/main/java-21/src/main/java/pattern_matching_switch/Main.java)
+\[[Исходный код](https://github.com/onakrainikoff/java-versions-features/blob/main/java-21/src/main/java/pattern_matching_switch/Main.java)\]
 
 **Официальная документация:**
 - [JEP 441: Pattern Matching for switch](https://openjdk.org/jeps/441)
@@ -219,7 +219,7 @@ static void printStartX(Object obj) {
 }
 ```
 
-[src](https://github.com/onakrainikoff/java-versions-features/blob/main/java-21/src/main/java/record_patterns/Main.java)
+\[[Исходный код](https://github.com/onakrainikoff/java-versions-features/blob/main/java-21/src/main/java/record_patterns/Main.java)\]
 
 **Официальная документация:**
 - [JEP 440: Record Patterns](https://openjdk.org/jeps/440)
@@ -238,7 +238,7 @@ String first = list.getFirst(); // "A"
 SequencedCollection<String> reversed = list.reversed(); 
 ```
 
-[src](https://github.com/onakrainikoff/java-versions-features/blob/main/java-21/src/main/java/sequenced_collections/Main.java)
+\[[Исходный код](https://github.com/onakrainikoff/java-versions-features/blob/main/java-21/src/main/java/sequenced_collections/Main.java)\]
 
 **Официальная документация:**
 - [JEP 431: Sequenced Collections](https://openjdk.org/jeps/431)
