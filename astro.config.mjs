@@ -9,3 +9,6 @@ export default defineConfig({
   site: "https://on8off.ru",
   integrations: [mdx(), sitemap(), solidJs(), tailwind({ applyBaseStyles: false })],
 })
+
+export const cdnUrl = 'https://storage.yandexcloud.net/cdn.on8off/';
+// export const cdnUrl = '';

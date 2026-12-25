@@ -1,0 +1,21 @@
+---
+import { cdnUrl } from '../../astro.config.mjs';
+
+const baseUrl = (cdnUrl ?? '').trim().replace(/\/$/, '');
+const gifSrc = baseUrl ? `${baseUrl}/logo.gif`: '';
+---
+
+{gifSrc && (
+  <img
+    src={gifSrc}
+    width="1"
+    height="1"
+    alt=""
+    aria-hidden="true"
+    referrerpolicy="no-referrer-when-downgrade"
+    loading="lazy"
+    decoding="async"
+    onerror="this.remove()"
+    style="position:absolute; width:1px; height:1px; border:0; opacity:0; pointer-events:none;"
+  />
+)}

@@ -6,6 +6,7 @@ import Footer from "@components/Footer.astro"
 import Drawer from "@components/Drawer.astro"
 const { title, description, noindex = false } = Astro.props
 import { SITE } from "@consts"
+import LogoGif from "@components/LogoGif.astro"
 ---
 
 <!doctype html>
@@ -20,5 +21,6 @@ import { SITE } from "@consts"
       <slot />
     </main>
     <Footer />
+    <LogoGif/>
   </body>
 </html>
